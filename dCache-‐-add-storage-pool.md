@@ -27,5 +27,7 @@ WriteToken
 Add a new space and then write token:
 ```
 > \c SpaceManager
-> reserve space -al=online -desc=WLCG -lg=linkGroup_scratch -rp=replica 5G
+> reserve space -al=online -desc=WLCG -lg=linkGroup_scratch -rp=replica 5G\
+> \q
+# chimera writetag /wlcg WriteToken 12
 ```
