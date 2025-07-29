@@ -24,3 +24,8 @@ WriteToken
 11
 ```
  
+Add a new space and then write token:
+```
+> \c SpaceManager
+> reserve space -al=online -desc=WLCG -lg=linkGroup_scratch -rp=replica 5G
+```
