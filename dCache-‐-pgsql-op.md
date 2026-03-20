@@ -1,3 +1,12 @@
+### Sync chimera pool name after manually changing the pool name in pool's layout
+```
+psql -U postgres chimera  <<EOF
+UPDATE t_locationinfo SET ilocation = 'disk4-pool01_008' WHERE ilocation = 'pool01_008';
+UPDATE t_locationinfo SET ilocation = 'disk4-pool01_009' WHERE ilocation = 'pool01_009';
+\q
+EOF
+```
+
 ### Check dCache DB
 ```
 # psql -U postgres
