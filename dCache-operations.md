@@ -1,3 +1,9 @@
+## Concept
+- PoolGroup: [ pool1, pool2, ... ], physical hardware, can be assigned to links
+- Linkgroup: [ Link1, Link2, ... ], logical space
+- SpaceToken write to LinkGroup 
+<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/b058c7f3-3441-4524-90f6-84a1f86ee40c" />
+
 ## Add replicates
 Initiate from the pool of files.
 ```
