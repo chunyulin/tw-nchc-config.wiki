@@ -1,3 +1,10 @@
+## Add replicates
+Initiate from the pool of files.
+```
+migration copy -target=pgroup:pgroup_zfs -pnfsid=<pnfsid1>,<pnfsid2>,...
+``` 
+
+## Add storage pool
 ### Add a local pool to a pgroup and assign the space to dteam:
 Let's assume a pgroup belonging to a link group has existed. 
 ```
