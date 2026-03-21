@@ -10,13 +10,15 @@
 
 # Access dCache
 ```
+AT=$(oidc-token wlcg)
 DAVSROOT=https://se01.grid.nchc.org.tw:2880/
-AAFLAG="--capath /etc/grid-security/certificates -H \"Authorization: Bearer ${AT}\""
-davix-ls -l ${AAFLAG} ${DAVSROOT} 
-davix-put   ${AAFLAG} /tmp/aaa.img ${DAVSROOT}/foo
-davix-get   ${AAFLAG} ${DAVSROOT}/foo /tmp/x
-davix-mkdir ${AAFLAG} ${DAVSROOT}/temp
-davix-rm    ${AAFLAG} ${DAVSROOT}/temp
+CAPATH="--capath /etc/grid-security/certificates"
+
+davix-ls -l ${CAPATH} -H "Authorization: Bearer ${AT}" ${DAVSROOT}
+davix-put   ${CAPATH} -H "Authorization: Bearer ${AT}" /tmp/aaa.img ${DAVSROOT}/foo
+davix-get   ${CAPATH} -H "Authorization: Bearer ${AT}" ${DAVSROOT}/foo /tmp/x
+davix-mkdir ${CAPATH} -H "Authorization: Bearer ${AT}" ${DAVSROOT}/temp
+davix-rm    ${CAPATH} -H "Authorization: Bearer ${AT}" ${DAVSROOT}/temp
 ```
 
 # Ref:
